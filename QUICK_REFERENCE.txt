@@ -1,0 +1,90 @@
+╔═══════════════════════════════════════════════════════════════╗
+║               BACKEND QUICK REFERENCE CARD                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🚀 START BACKEND:
+   → Double-click: start-local.bat
+   → URL: http://localhost:4000
+
+🛑 STOP BACKEND:
+   → Press: Ctrl + C
+   → Or: npm run server:stop
+
+🔄 RESTART:
+   → npm run server:restart
+
+📊 STATUS:
+   → npm run server:status
+
+────────────────────────────────────────────────────────────────
+
+🔗 URLS:
+
+   Backend:  http://localhost:4000
+   API:      http://localhost:4000/api
+
+────────────────────────────────────────────────────────────────
+
+👤 DEFAULT LOGIN:
+
+   Username: admin
+   Password: admin123
+
+────────────────────────────────────────────────────────────────
+
+🛠️ COMMON COMMANDS:
+
+   npm start              - Start server
+   npm run dev            - Dev mode (auto-reload)
+   npm run migrate        - Database migration
+   npm run test-backend   - Test if backend running
+   npm run check-status   - Full system check
+
+────────────────────────────────────────────────────────────────
+
+🧪 QUICK TEST:
+
+   Browser → http://localhost:4000
+   Expected: {"message":"Absensi API"}
+
+────────────────────────────────────────────────────────────────
+
+🐛 TROUBLESHOOTING:
+
+   Port busy?     → npm run server:stop
+   DB error?      → npm run check-status
+   No tables?     → npm run migrate
+   Deps missing?  → npm install
+
+────────────────────────────────────────────────────────────────
+
+📖 FULL DOCS:
+
+   START_BACKEND_LOCAL.txt    - Quick start
+   CARA_PAKAI_BACKEND.md      - Panduan lengkap
+   SERVER_MANAGEMENT.md       - Server commands
+   BIOMETRIC_AUTO_IP.md       - Auto-detect IP
+
+────────────────────────────────────────────────────────────────
+
+⚡ QUICK START:
+
+   1. Double-click: start-local.bat
+   2. Wait: "Server running on 4000"
+   3. Done! ✅
+
+────────────────────────────────────────────────────────────────
+
+✨ FEATURES:
+
+   ✅ Auto-detect middleware IP (biometric)
+   ✅ Supabase PostgreSQL database
+   ✅ JWT authentication
+   ✅ File upload support
+   ✅ Device configuration management
+   ✅ 14+ database tables ready
+
+════════════════════════════════════════════════════════════════
+
+JUST DOUBLE-CLICK start-local.bat TO START! 🚀
+

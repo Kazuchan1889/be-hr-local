@@ -1,0 +1,81 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           START BACKEND LOCAL - QUICK GUIDE                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🚀 3 CARA START BACKEND DI PORT 4000:
+
+────────────────────────────────────────────────────────────────
+
+[1] DOUBLE-CLICK SCRIPT (PALING MUDAH!) ⭐
+
+    Windows:
+      → Double-click: start-local.bat
+    
+    Mac/Linux:
+      → bash start-local.sh
+    
+    Script akan otomatis:
+      ✅ Check .env file
+      ✅ Install dependencies (jika belum)
+      ✅ Start server di port 4000
+
+────────────────────────────────────────────────────────────────
+
+[2] NPM COMMAND
+
+    cd BE
+    npm install    (first time only)
+    npm start      (start server)
+
+────────────────────────────────────────────────────────────────
+
+[3] NODE LANGSUNG
+
+    cd BE
+    npm install    (first time only)
+    node server.js
+
+────────────────────────────────────────────────────────────────
+
+✅ SERVER JALAN KALAU MUNCUL:
+
+    DB connected
+    Server running on 4000
+
+────────────────────────────────────────────────────────────────
+
+🔗 ACCESS:
+
+    Backend:  http://localhost:4000
+    API:      http://localhost:4000/api
+
+    Login:    admin / admin123
+
+────────────────────────────────────────────────────────────────
+
+🧪 TEST:
+
+    Browser:  http://localhost:4000
+    Response: {"message":"Absensi API"}
+
+    Script:   node test-backend-running.js
+
+────────────────────────────────────────────────────────────────
+
+🛠️ USEFUL COMMANDS:
+
+    npm start              - Start server
+    npm run dev            - Dev mode (auto-reload)
+    npm run server:stop    - Stop server
+    npm run server:restart - Restart
+    npm run server:status  - Check status
+    npm run migrate        - Database migration
+
+────────────────────────────────────────────────────────────────
+
+📖 DETAILED GUIDE: LOCAL_SETUP_GUIDE.md
+
+────────────────────────────────────────────────────────────────
+
+QUICK START: Just double-click start-local.bat! 🚀
+
